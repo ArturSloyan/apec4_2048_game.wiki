@@ -58,7 +58,7 @@ Web
  - [Phaser](https://docs.phaser.io/phaser/getting-started/what-is-phaser) steuert das eigentliche Spiel in einem **Canvas**, das in die React-Komponenten eingebettet wird (game rendering)
 
 Datenbank
- - [Postgresql](https://www.postgresql.org/)
+ - [PostgreSQL](https://www.postgresql.org/)
 
 
 ## Meilsteine
