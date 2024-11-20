@@ -16,7 +16,7 @@ Montags wird verbal besprochen, was letzte Woche passiert ist und ein neuer Plan
 Start des Projektes: 20. Nov 2024  
 End des Projektes: 24. Jan 2025
 
-Presentation: 27. Jan - 7. Feb (nicht sicher wann es statt findet)
+Presentation: 27. Jan - 7. Feb (nicht sicher wann es stattfindet)
 
 ### Projekt
 
@@ -45,11 +45,11 @@ Wenn das Spiel zur Ende kommt, wird der Score sich unter den eingelogten Benutze
 
 ## Ziel
 
-- das Spiel logik muss funktionieren
-- schönes UI
-- login
-- rangliste
-- das Spiel am ende auf dem Server hosten
+- die Spiellogik muss funktionieren
+- schöne UI
+- Login-Funktion
+- Rangliste
+- das Spiel am Ende auf dem Server hosten
 
 ## Systeme
 
