@@ -4,6 +4,7 @@
 
 ### Team
 
+Team Name: ANH Games
 Teamleiter: Nika Zupancic  
 Mitglieder: Hilal Karsli, Artur Sloyan
 
