@@ -40,6 +40,7 @@ _Execute following commands._
 * If you are connected to a database, With `\dt` you will get all tables of the database with scheme, type, name and owner information.
 * If you are connected to a database, With `\dt+` you will get all tables of the database with scheme, type, name, owner, persistence, access method, size and description information.
 * If you are connected to a database, with `\dt "TABLENAME"` or `\dt+ "TABLENAME"`, you will get the information described above of TABLENAME.
+* With `d+ "TABLENAME"`, you will get all table columns with their data type and nullability state.
 
 ⚠️ **Please note that PostgreSQL is case sensitive and you need  
 to execute the commands as in this documentation, otherwhise they will not work.**
