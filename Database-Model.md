@@ -3,25 +3,24 @@ to execute the commands as in this documentation, otherwhise they will not work.
 
 ## Connect to PostgreSQL using Windows Terminal
 
-* Open Windows Terminal
-* Execute following command
+_Open Windows Terminaland execute following command._
 ##### Windows PowerShell
 `psql -U postgres`
 
 ## Create Database
-* Execute following command  
+_Execute following command._
 #### Windows PowerShell
 `CREATE DATABASE UserScoresManagerDB;`
 
 ## Connect to your database
-* Execute following command
+_Execute following command._
 #### Windows PowerShell
 `\c userscoresmanagerdb;  `
 
 _In this command, the letter 'c' stands for "connect"._  
 
 ## Create Tables
-_Execute following commands_
+_Execute following commands._
 
 ### User
 #### Windows PowerShell
