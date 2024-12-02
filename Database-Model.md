@@ -1,6 +1,3 @@
-⚠️ **Please note that PostgreSQL is case sensitive and you need  
-to execute the commands as in this documentation, otherwhise they will not work.**
-
 ## Connect to PostgreSQL using Windows Terminal
 
 _Open Windows Terminaland execute following command._
@@ -44,7 +41,12 @@ _Execute following commands._
 * If you are connected to a database, With `\dt+` you will get all tables of the database with scheme, type, name, owner, persistence, access method, size and description information.
 * If you are connected to a database, with `\dt "TABLENAME"` or `\dt+ "TABLENAME"`, you will get the information described above of TABLENAME.
 
-## ER DIAGRAM
+⚠️ **Please note that PostgreSQL is case sensitive and you need  
+to execute the commands as in this documentation, otherwhise they will not work.**
+
+---
+
+## ER Diagram
 ```mermaid
 erDiagram
     User {
