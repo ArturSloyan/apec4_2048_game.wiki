@@ -45,5 +45,21 @@ _In this command, the letter 'c' stands for "connect"._
 * If you are connected to a database, With `\dt+` you will get all tables of the database with scheme, type, name, owner, persistence, access method, size and description information.
 * If you are connected to a database, with `\dt "TABLENAME"` or `\dt+ "TABLENAME"`, you will get the information described above of TABLENAME.
 
-ER DIAGRAM COMING SOON ...
+## ER DIAGRAM
+```mermaid
+erDiagram
+    User {
+        INT UserId PK
+        CHAR(64) Username
+        CHAR(128) EmailAddress
+        TEXT Password
+    }
+    ScoreBoard {
+        INT ScoreId PK
+        DATE Date
+        INT Score
+        INT UserId FK
+    }
+    User ||--o{ ScoreBoard : "has"
+```
 
