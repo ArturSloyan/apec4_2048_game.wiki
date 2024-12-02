@@ -1,4 +1,4 @@
-**! Please note that PostgreSQL is case sensitive and you need  
+** ⚠️ Please note that PostgreSQL is case sensitive and you need  
 to execute the commands as in this documentation, otherwhise they will not work.**
 
 ## Connect to PostgreSQL using Windows Terminal
@@ -21,7 +21,7 @@ to execute the commands as in this documentation, otherwhise they will not work.
 _In this command, the letter 'c' stands for "connect"._  
 
 ## Create Tables
-* Execute following command
+_Execute following commands_
 
 ### User
 #### Windows PowerShell
