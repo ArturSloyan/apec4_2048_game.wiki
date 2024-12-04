@@ -22,7 +22,7 @@ _Execute following commands._
 ### User
 #### Windows PowerShell
 `CREATE TABLE "User"(`  
-`UserId SERIAL PRIMARY KEY,,`  
+`UserId SERIAL PRIMARY KEY,`  
 `Username CHAR(64) NOT NULL,`  
 `EmailAddress CHAR(128) NOT NULL,`  
 `Password TEXT NOT NULL);`  
@@ -30,10 +30,10 @@ _Execute following commands._
 ### ScoreBoard
 #### Windows PowerShell
 `CREATE TABLE "ScoreBoard"(`  
-`ScoreId SERIAL PRIMARY KEY,,`  
+`ScoreId SERIAL PRIMARY KEY,`  
 `Date DATE NOT NULL,`  
 `Score INT NOT NULL,`  
-`UserId INT NOT NULL REFERENCES "User"(UserId))`  
+`UserId INT NOT NULL REFERENCES "User"(UserId));`  
 
 ## Other Commands in Windows Terminal
 * With `\l`, you will get a list of all PostgreSQL databases.
