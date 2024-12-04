@@ -19,9 +19,9 @@ _In this command, the letter 'c' stands for "connect"._
 ## Create Tables
 _Execute following commands._
 
-### Users
+### User
 #### Windows PowerShell
-`CREATE TABLE "Users"(`  
+`CREATE TABLE "User"(`  
 `UserId SERIAL PRIMARY KEY,`  
 `Username CHAR(64) NOT NULL,`  
 `EmailAddress CHAR(128) NOT NULL,`  
