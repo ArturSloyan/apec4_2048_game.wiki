@@ -12,7 +12,7 @@ _Execute following command._
 ## Connect to your database
 _Execute following command._
 #### Windows PowerShell
-`\c userscoresmanagerdb;  `
+`\c userscoresmanagerdb;`
 
 _In this command, the letter 'c' stands for "connect"._  
 
