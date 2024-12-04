@@ -11,3 +11,6 @@ Wir haben uns PostgreSQL heruntergeladen. Angefangen mit der Login logik.
 ## 02. Dezember 2024
 
 Hab mit der Login Logic weitergemacht und schonmal minimal Oberflächen für Login und Signup erstellt.
+
+## 04. Dezember 2024
+
