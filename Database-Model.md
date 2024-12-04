@@ -22,7 +22,7 @@ _Execute following commands._
 ### User
 #### Windows PowerShell
 `CREATE TABLE "User"(`  
-`UserId INT PRIMARY KEY NOT NULL,`  
+`UserId SERIAL PRIMARY KEY,,`  
 `Username CHAR(64) NOT NULL,`  
 `EmailAddress CHAR(128) NOT NULL,`  
 `Password TEXT NOT NULL);`  
@@ -30,7 +30,7 @@ _Execute following commands._
 ### ScoreBoard
 #### Windows PowerShell
 `CREATE TABLE "ScoreBoard"(`  
-`ScoreId INT PRIMARY KEY NOT NULL,`  
+`ScoreId SERIAL PRIMARY KEY,,`  
 `Date DATE NOT NULL,`  
 `Score INT NOT NULL,`  
 `UserId INT NOT NULL REFERENCES "User"(UserId))`  
