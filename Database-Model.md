@@ -19,17 +19,17 @@ _In this command, the letter 'c' stands for "connect"._
 ## Create Tables
 _Execute following commands._
 
-### User
+### Users
 #### Windows PowerShell
-`CREATE TABLE "User"(`  
+`CREATE TABLE "Users"(`  
 `UserId SERIAL PRIMARY KEY,`  
 `Username CHAR(64) NOT NULL,`  
 `EmailAddress CHAR(128) NOT NULL,`  
 `Password TEXT NOT NULL);`  
 
-### ScoreBoard
+### Scores
 #### Windows PowerShell
-`CREATE TABLE "ScoreBoard"(`  
+`CREATE TABLE "Scores"(`  
 `ScoreId SERIAL PRIMARY KEY,`  
 `Date DATE NOT NULL,`  
 `Score INT NOT NULL,`  
@@ -50,18 +50,18 @@ to execute the commands as in this documentation, otherwhise they will not work.
 ## ER Diagram
 ```mermaid
 erDiagram
-    User {
+    Users {
         INT UserId PK
         CHAR(64) Username
         CHAR(128) EmailAddress
         TEXT Password
     }
-    ScoreBoard {
+    Scores {
         INT ScoreId PK
         DATE Date
         INT Score
         INT UserId FK
     }
-    User ||--o{ ScoreBoard : "has"
+    Users ||--o{ Scores : "has"
 ```
 
