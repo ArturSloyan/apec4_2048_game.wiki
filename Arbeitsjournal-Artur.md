@@ -15,3 +15,7 @@ Hab mit der Login Logic weitergemacht und schonmal minimal Oberflächen für Log
 ## 04. Dezember 2024
 
 Hab versucht eine test datenbank zu machen, die anbindung zu machen und test user zu regristieren, habs aber nicht geschafft aber zum glück hat ein Teammitglied schon die Regristrierung gemacht und ich konnte mich somit voll und ganz aufs login fokussieren. Ich habe schonmal mit dem Token erstellen angefangen aber muss es bei mir jetzt so weit bekommen das ich überhaupt einen lokalen database habe.
+
+## 09. Dezember 2024
+
+Token angeschnitten, der token wird im local storage gespeichert das ein user sich nicht jedes mal einloggen muss. Funktioniert noch nicht ganz. Login abchecken ob user & password auf der datenbank gibt funktioniert auch noch ned ganz, bin dran.
