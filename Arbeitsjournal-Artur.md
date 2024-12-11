@@ -19,3 +19,7 @@ Hab versucht eine test datenbank zu machen, die anbindung zu machen und test use
 ## 09. Dezember 2024
 
 Token angeschnitten, der token wird im local storage gespeichert das ein user sich nicht jedes mal einloggen muss. Funktioniert noch nicht ganz. Login abchecken ob user & password auf der datenbank gibt funktioniert auch noch ned ganz, bin dran.
+
+## 11. Dezember 2024
+
+Login funktioniert auf port 3000.
