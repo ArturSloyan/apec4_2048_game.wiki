@@ -23,3 +23,6 @@ Token angeschnitten, der token wird im local storage gespeichert das ein user si
 ## 11. Dezember 2024
 
 Login funktioniert auf port 3000.
+
+## 16. Dezember 2024
+
