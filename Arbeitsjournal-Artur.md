@@ -27,3 +27,6 @@ Login funktioniert auf port 3000.
 ## 16. Dezember 2024
 
 Login eines users funktioniert jetzt.
+
+## 08. Jänner 2025
+
