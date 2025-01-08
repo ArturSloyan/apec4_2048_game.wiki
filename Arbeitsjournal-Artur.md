@@ -30,3 +30,4 @@ Login eines users funktioniert jetzt.
 
 ## 08. Jänner 2025
 
+Dadurch das ich mein Laptop über den Urlaub neu aufsetzen musste weil nix mehr funktioniert hat muss ich erstmal PostgreSQL herunterladen.
