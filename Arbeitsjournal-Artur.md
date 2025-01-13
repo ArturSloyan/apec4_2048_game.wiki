@@ -29,3 +29,7 @@ Login eines users funktioniert jetzt.
 ## 08. Jänner 2025
 
 Dadurch das ich mein Laptop über den Urlaub neu aufsetzen musste weil nix mehr funktioniert hat muss ich erstmal PostgreSQL herunterladen.
+
+## 13. Jänner 2025
+
+Bei meinem Branch funktioniert garnichts mehr da ich von main gefetched und gemerged hab was nicht auf dem neuesten Stand ist. Dann habe ich versucht auf den letzten stand zu gehen aber es funktioniert auch beim letzten stand von mir aufeinmal nix mehr.
