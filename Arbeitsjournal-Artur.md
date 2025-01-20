@@ -40,3 +40,4 @@ login fertig.
 
 ## 20. Jänner 2025
 
+auch die restlichen fehler und funktionen zu login wie das hiding von buttons beim login und so weiter erledigt. jetzt mache ich die zentralisierte datenbank
