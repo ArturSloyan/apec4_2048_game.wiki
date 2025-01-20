@@ -36,4 +36,7 @@ Bei meinem Branch funktioniert garnichts mehr da ich von main gefetched und geme
 
 ## 15. Jänner 2025
 
-login fertig. 
+login fertig.
+
+## 20. Jänner 2025
+
