@@ -44,4 +44,4 @@ auch die restlichen fehler und funktionen zu login wie das hiding von buttons be
 
 ## 22. Jänner 2025
 
-Das letzte mal hab ich die zentralisierte datenbank probiert und bei mir ist sie gegangen, leider nicht bei den anderen kollegen. Jetzt muss ich das problem fixen.
+Das letzte mal hab ich die zentralisierte datenbank probiert und bei mir ist sie gegangen, leider nicht bei den anderen kollegen. Jetzt muss ich das problem fixen. es lag daran weil die kollegin wo ich es versucht hab im schulnetz war und dieses den port für die databaseconnection essentiell ist geblockt hat. Jetzt mach ich die ui und die usernotification beim register und login page besser.
