@@ -40,4 +40,8 @@ login fertig.
 
 ## 20. Jänner 2025
 
-auch die restlichen fehler und funktionen zu login wie das hiding von buttons beim login und so weiter erledigt. jetzt mache ich die zentralisierte datenbank
+auch die restlichen fehler und funktionen zu login wie das hiding von buttons beim login und so weiter erledigt. jetzt mache ich die zentralisierte datenbank. als zentralisierte datenbank benutze ich render.com.
+
+## 22. Jänner 2025
+
+Das letzte mal hab ich die zentralisierte datenbank probiert und bei mir ist sie gegangen, leider nicht bei den anderen kollegen. Jetzt muss ich das problem fixen.
